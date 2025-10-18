@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ImiliPocket</string>
+
+    <!-- Navigation -->
+    <string name="title_dashboard">Главная</string>
+    <string name="title_transactions">Транзакции</string>
+    <string name="title_budget">Бюджет</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_add_transaction">Добавить транзакцию</string>
+    <string name="title_edit_transaction">Редактировать транзакцию</string>
+
+    <!-- Transaction -->
+    <string name="hint_title">Название</string>
+    <string name="hint_amount">Сумма</string>
+    <string name="hint_category">Категория</string>
+    <string name="hint_date">Дата</string>
+    <string name="hint_type">Тип</string>
+    <string name="hint_currency">Выберите валюту</string>
+    <string name="type_income">Доход</string>
+    <string name="type_expense">Расход</string>
+    <string name="no_transactions">Транзакций пока нет</string>
+
+    <!-- Budget -->
+    <string name="hint_monthly_budget">Месячный бюджет</string>
+    <string name="budget_warning">Предупреждение: осталось менее 20%</string>
+    <string name="budget_exceeded">Бюджет превышен!</string>
+
+    <!-- Settings -->
+    <string name="settings_currency">Валюта</string>
+    <string name="settings_backup">Резервное копирование</string>
+    <string name="settings_restore">Восстановление данных</string>
+    <string name="settings_notifications">Уведомления</string>
+
+    <!-- Messages -->
+    <string name="msg_transaction_saved">Транзакция успешно сохранена</string>
+    <string name="msg_transaction_deleted">Транзакция успешно удалена</string>
+    <string name="msg_budget_updated">Бюджет успешно обновлён</string>
+    <string name="msg_backup_success">Данные успешно сохранены в резервную копию</string>
+    <string name="msg_restore_success">Данные успешно восстановлены</string>
+    <string name="msg_error">Произошла ошибка</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_edit">Изменить</string>
+    <string name="delete">Удалить</string>
+
+    <!-- New strings from the code block -->
+    <string name="total_balance">Общий баланс</string>
+    <string name="income">Доход</string>
+    <string name="expense">Расход</string>
+    <string name="save">Сохранить</string>
+    <string name="backup">Резервная копия</string>
+    <string name="restore">Восстановить</string>
+    <string name="add_transaction">Добавить транзакцию</string>
+    <string name="edit_transaction">Редактировать транзакцию</string>
+    <string name="delete_transaction">Удалить транзакцию</string>
+
+    <string-array name="transaction_categories">
+        <item>Зарплата</item>
+        <item>Фриланс</item>
+        <item>Инвестиции</item>
+        <item>Подарки</item>
+        <item>Еда</item>
+        <item>Транспорт</item>
+        <item>Жильё</item>
+        <item>Коммунальные услуги</item>
+        <item>Развлечения</item>
+        <item>Покупки</item>
+        <item>Здравоохранение</item>
+        <item>Образование</item>
+        <item>Прочее</item>
+    </string-array>
+
+    <string name="currency_usd">USD ($)</string>
+    <string name="currency_eur">EUR (€)</string>
+    <string name="currency_gbp">GBP (£)</string>
+    <string name="currency_jpy">JPY (¥)</string>
+    <string name="currency_inr">INR (₹)</string>
+    <string name="currency_aud">AUD (A$)</string>
+    <string name="currency_cad">CAD (C$)</string>
+    <string name="currency_lkr">LKR (රු)</string>
+    <string name="currency_cny">CNY (¥)</string>
+    <string name="currency_sgd">SGD (S$)</string>
+    <string name="currency_myr">MYR (RM)</string>
+    <string name="currency_thb">THB (฿)</string>
+    <string name="currency_idr">IDR (Rp)</string>
+    <string name="currency_php">PHP (₱)</string>
+    <string name="currency_vnd">VND (₫)</string>
+    <string name="currency_krw">KRW (₩)</string>
+    <string name="currency_aed">AED (د.إ)</string>
+    <string name="currency_sar">SAR (﷼)</string>
+    <string name="currency_qar">QAR (﷼)</string>
+</resources>

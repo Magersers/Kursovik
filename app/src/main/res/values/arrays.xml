@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="currencies">
+        <item>LKR - Шри-ланкийская рупия</item>
+        <item>USD - Доллар США</item>
+        <item>EUR - Евро</item>
+        <item>GBP - Британский фунт</item>
+        <item>INR - Индийская рупия</item>
+        <item>AUD - Австралийский доллар</item>
+        <item>CAD - Канадский доллар</item>
+        <item>SGD - Сингапурский доллар</item>
+    </string-array>
+</resources>
